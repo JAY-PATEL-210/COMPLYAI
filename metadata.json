@@ -1,0 +1,10 @@
+{
+  "name": " ComplyAI – Your AI Compliance Officer",
+  "description": "Stay compliant. Stay ahead. Powered by AI. AI-powered compliance platform providing smart dashboards, policy analyzer with version comparison, automated compliance checklists, government update feeds, document vault, team workflows, voice assistant, and multi-language support (English, Gujarati, Hindi).",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
